@@ -1,5 +1,3 @@
-// Configuration
-const REPORT_CHANNEL_ID = '1481563754213675092'; // Tip: Idealnya pindahkan ini ke file .env
 
 module.exports = {
     name: 'voiceStateUpdate',

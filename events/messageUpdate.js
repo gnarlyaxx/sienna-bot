@@ -1,5 +1,3 @@
-// Configuration
-const ADMIN_CHANNEL_ID = '1481583017498513439';
 
 module.exports = {
     name: 'messageUpdate',
